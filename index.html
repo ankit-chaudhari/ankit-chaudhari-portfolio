@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Ankit Chaudhari — Test Automation Engineer specializing in Java, Selenium, Playwright, TypeScript, automation frameworks and quality engineering.">
+  <title>Ankit Chaudhari | Test Automation Engineer</title>
+  <style>
+    :root {
+      --bg: #090e1b;
+      --surface: #10182a;
+      --surface-2: #141f35;
+      --text: #edf3ff;
+      --muted: #aab7ce;
+      --line: rgba(185, 203, 235, .15);
+      --accent: #71e0c2;
+      --accent-2: #82aaff;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background:
+        radial-gradient(circle at 82% 0%, rgba(77, 111, 196, .17), transparent 30rem),
+        radial-gradient(circle at 5% 28%, rgba(53, 190, 159, .10), transparent 25rem),
+        var(--bg);
+      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: auto; }
+    .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px); background: rgba(9,14,27,.78); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: .02em; }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; gap: 24px; color: var(--muted); font-size: .91rem; }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { padding: 94px 0 76px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 56px; align-items: center; }
+    .eyebrow { color: var(--accent); font-weight: 750; letter-spacing: .14em; text-transform: uppercase; font-size: .76rem; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -.055em; margin: 16px 0 18px; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .lead { max-width: 720px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 18px; border-radius: 12px; font-weight: 750; border: 1px solid var(--line); transition: .2s ease; }
+    .btn.primary { background: var(--accent); color: #07151a; border-color: var(--accent); }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.secondary:hover { border-color: var(--accent); color: var(--accent); }
+    .profile-card { border: 1px solid var(--line); border-radius: 24px; padding: 26px; background: linear-gradient(145deg, rgba(24,38,64,.95), rgba(13,20,36,.92)); box-shadow: 0 24px 80px rgba(0,0,0,.24); }
+    .monogram { width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center; font-size: 1.55rem; font-weight: 900; color: #07151a; background: linear-gradient(135deg, var(--accent), #a4f3dc); margin-bottom: 20px; }
+    .profile-card h2 { margin: 0 0 5px; font-size: 1.35rem; }
+    .profile-card p { margin: 0; color: var(--muted); }
+    .profile-meta { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 18px; display: grid; gap: 10px; color: var(--muted); font-size: .93rem; }
+    .profile-meta strong { color: var(--text); font-weight: 650; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    .section-head { margin-bottom: 28px; }
+    .kicker { color: var(--accent-2); text-transform: uppercase; letter-spacing: .13em; font-size: .74rem; font-weight: 800; }
+    h2.section-title { margin: 6px 0 0; font-size: clamp(1.8rem, 3vw, 2.55rem); letter-spacing: -.035em; line-height: 1.2; }
+    .muted { color: var(--muted); }
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+    .stat, .panel, .skill-card, .experience, .project { background: rgba(16,24,42,.82); border: 1px solid var(--line); border-radius: 18px; }
+    .stat { padding: 22px; }
+    .stat strong { display: block; color: var(--accent); font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -.04em; }
+    .stat span { color: var(--muted); font-size: .9rem; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
+    .panel { padding: 26px; }
+    .panel h3 { margin: 0 0 10px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { border: 1px solid rgba(113,224,194,.22); background: rgba(113,224,194,.07); color: #c8f7e9; border-radius: 999px; padding: 7px 12px; font-size: .88rem; }
+    .skill-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    .skill-card { padding: 21px; }
+    .skill-card h3 { margin: 0 0 12px; font-size: 1rem; }
+    .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; }
+    .timeline { display: grid; gap: 18px; }
+    .experience { padding: 26px; position: relative; }
+    .exp-top { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+    .experience h3 { margin: 0; font-size: 1.25rem; }
+    .role { color: var(--accent); font-weight: 700; margin-top: 3px; }
+    .date { color: var(--muted); font-size: .9rem; }
+    .experience ul { margin: 17px 0 0; padding-left: 20px; color: var(--muted); }
+    .experience li { padding: 4px 0; }
+    .product-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .product-list span { font-size: .82rem; border-radius: 8px; padding: 5px 9px; background: var(--surface-2); color: #c6d5ef; }
+    .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .project { padding: 24px; }
+    .project h3 { margin: 0 0 8px; }
+    .project p { color: var(--muted); margin: 0; }
+    .ai-note { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; color: var(--muted); }
+    .education { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 22px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+    .contact { text-align: center; padding-bottom: 82px; }
+    .contact-box { padding: 38px; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(135deg, rgba(113,224,194,.10), rgba(130,170,255,.10)); }
+    .contact-box p { color: var(--muted); }
+    .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; padding-top: 66px; gap: 32px; }
+      .profile-card { max-width: 480px; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .about-grid, .skill-grid { grid-template-columns: 1fr 1fr; }
+      .navlinks { gap: 13px; font-size: .82rem; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 28px, var(--max)); }
+      .nav { min-height: 62px; }
+      .navlinks { display: none; }
+      .hero { padding: 58px 0 52px; }
+      section { padding: 48px 0; }
+      .stats, .about-grid, .skill-grid, .project-grid { grid-template-columns: 1fr; }
+      .stat { padding: 18px; }
+      .experience, .panel, .project { padding: 20px; }
+      .contact-box { padding: 26px 18px; }
+    }
+    @media print {
+      .topbar, .actions, .contact-links { display: none; }
+      body { background: white; color: #111; }
+      .muted, .lead, .profile-card p, .experience ul, .project p { color: #444; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home">ANKIT<span>.</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Test Automation Engineer · Quality Engineering</div>
+        <h1>Hi, I'm Ankit.<br>I make software <em>more reliable.</em></h1>
+        <p class="lead">Test Automation Engineer with 3.5 years of experience building and maintaining automation for enterprise legal-tech, government, HRMS and CRM products. Focused on reliable test frameworks, meaningful coverage and continuous quality improvement.</p>
+        <div class="actions">
+          <a class="btn primary" href="assets/Ankit_Chaudhari_Resume.pdf" download>Download Resume ↗</a>
+          <a class="btn secondary" href="mailto:c.ankit1106@gmail.com">Contact Me</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="monogram" aria-hidden="true">AC</div>
+        <h2>Ankit Chaudhari</h2>
+        <p>Test Automation Engineer</p>
+        <div class="profile-meta">
+          <div>📍 <strong>Surat, Gujarat, India</strong></div>
+          <div>✉️ <a href="mailto:c.ankit1106@gmail.com">c.ankit1106@gmail.com</a></div>
+          <div>☎️ <a href="tel:+918329543668">+91 8329543668</a></div>
+          <div>🎯 <strong>QA Automation · SDET opportunities</strong></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="highlights">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Impact at a glance</div><h2 class="section-title">Results backed by real work.</h2></div>
+        <div class="stats">
+          <div class="stat"><strong>110+</strong><span>Automation requirements delivered</span></div>
+          <div class="stat"><strong>210+</strong><span>Automation defects resolved</span></div>
+          <div class="stat"><strong>520+</strong><span>Pull requests contributed</span></div>
+          <div class="stat"><strong>9</strong><span>Automation repositories</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">About me</div><h2 class="section-title">Quality engineering with an automation-first mindset.</h2></div>
+        <div class="about-grid">
+          <div class="panel">
+            <h3>Professional profile</h3>
+            <p class="muted">I work across the software testing lifecycle—from understanding requirements and designing test scenarios to developing automation, investigating failures, reviewing code and supporting regression execution. My core automation experience is with Java, Selenium, TestNG and Page Object Model, complemented by practical Playwright and TypeScript experience.</p>
+            <p class="muted">I enjoy improving maintainability and reliability through reusable components, clear test data, stable synchronization and evidence-based defect analysis.</p>
+          </div>
+          <div class="panel">
+            <h3>What I bring</h3>
+            <div class="chips">
+              <span class="chip">Automation framework development</span><span class="chip">Regression strategy</span><span class="chip">Defect investigation</span><span class="chip">Code reviews</span><span class="chip">Parallel execution troubleshooting</span><span class="chip">AI-assisted QA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Technical skills</div><h2 class="section-title">Tools and practices I work with.</h2></div>
+        <div class="skill-grid">
+          <div class="skill-card"><h3>UI Automation</h3><p>Playwright with TypeScript (hands-on), Selenium with Java</p></div>
+          <div class="skill-card"><h3>Automation Frameworks</h3><p>TestNG, Page Object Model (POM), data-driven testing, reusable page objects and utilities, soft assertions</p></div>
+          <div class="skill-card"><h3>Test Engineering</h3><p>Functional, smoke, sanity, regression, integration, system, ad-hoc and end-to-end testing; defect triage and test-data cleanup</p></div>
+          <div class="skill-card"><h3>CI/CD & Collaboration</h3><p>Azure DevOps pipelines and Test Plans, Git, GitHub, Jira, Agile / Scrum; Jenkins exposure</p></div>
+          <div class="skill-card"><h3>Programming</h3><p>Java, TypeScript, SQL; foundational C, C++ and HTML</p></div>
+          <div class="skill-card"><h3>Tools & AI in Testing</h3><p>IntelliJ IDEA, VS Code, Claude Code; AI-assisted test design, script drafting and failure analysis</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Career journey</div><h2 class="section-title">Professional experience.</h2></div>
+        <div class="timeline">
+          <article class="experience">
+            <div class="exp-top">
+              <div><h3>Casepoint</h3><div class="role">Test Automation Engineer · Surat, Gujarat</div></div>
+              <div class="date">21 April 2025 – Present</div>
+            </div>
+            <p class="muted">Enterprise legal-tech and government software across eDiscovery, FOIA request management and case management.</p>
+            <ul>
+              <li>Delivered 110+ automation requirements from requirement analysis and test design through script development, code review, pipeline execution and Azure DevOps test-case updates.</li>
+              <li>Resolved 210+ automation defects by investigating regression failures, environment issues and flaky tests; improved locators, synchronization and test flows.</li>
+              <li>Contributed 520+ pull requests (480+ merged) across 9 automation repositories covering FOIAXpress, ASTRA and 7 eCase applications.</li>
+              <li>Built reusable page objects and helpers, validated generated Excel, Word, CSV, HTML and PDF reports, and troubleshot multithreading and parallel-run issues.</li>
+              <li>Worked with Azure DevOps (TFS) pipelines and Test Plans, maintained QA / Auto / Performance-Testing suites, and used Claude Code to assist script drafting and failure analysis with independent validation.</li>
+            </ul>
+            <div class="product-list"><span>FOIAXpress / FX</span><span>eCase suite</span><span>ASTRA</span><span>Java</span><span>Selenium</span><span>TestNG</span><span>Maven</span><span>Azure DevOps</span></div>
+          </article>
+          <article class="experience">
+            <div class="exp-top">
+              <div><h3>CHPL Pvt. Ltd.</h3><div class="role">Senior QA Engineer · Ahmedabad, Gujarat</div></div>
+              <div class="date">5 June 2023 – 19 April 2025</div>
+            </div>
+            <p class="muted">QA work across MyCo HRMS and CRM-based product workflows.</p>
+            <ul>
+              <li>Analysed requirements and user stories, prepared test scenarios and test cases, and maintained requirement-to-test traceability.</li>
+              <li>Executed functional, system, integration, smoke, sanity, ad-hoc and regression testing; recorded results and raised defects with clear evidence.</li>
+              <li>Created Selenium automation scripts using Java and TestNG with Page Object Model and reusable test classes.</li>
+              <li>Used Maven, Git, GitHub and Azure DevOps; supported database validation with SQL and API checks with Postman.</li>
+            </ul>
+            <div class="product-list"><span>MyCo HRMS</span><span>CRM</span><span>Java</span><span>Selenium</span><span>TestNG</span><span>POM</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Product & project exposure</div><h2 class="section-title">Domains and products I've tested.</h2></div>
+        <div class="project-grid">
+          <article class="project"><h3>FOIAXpress / FX</h3><p>End-to-end FOIA request processing, document management, review and redaction workflows, consultations, reports, EDR and PAL public portal.</p></article>
+          <article class="project"><h3>eCase suite</h3><p>Audit, Investigations, eComplaint, ERLR, RA, ADR and Core applications, including DRM, attachments and OnlyOffice document editing.</p></article>
+          <article class="project"><h3>ASTRA</h3><p>Casepoint's AI-powered eDiscovery assistant, including agents and skills, CaseAssist tools, Inbox chat, Tasks, Workstreams, search, notes and folders.</p></article>
+          <article class="project"><h3>MyCo HRMS & CRM</h3><p>Testing workflows involving employee information, attendance, payroll and tax-related processes, alongside CRM-based product workflows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">AI-assisted testing</div><h2 class="section-title">Using AI thoughtfully in QA workflows.</h2></div>
+        <p class="ai-note">I use AI assistants and agent-style workflows to explore test scenarios and edge cases, draft or explain Playwright / TypeScript test code, improve locator strategies, summarize failures and support initial root-cause investigation. I independently verify outputs and follow responsible practices around test-data privacy and human approval.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Education</div><h2 class="section-title">Academic background.</h2></div>
+        <div class="education"><div><strong>Bachelor of Engineering</strong><div class="muted">Sant Gadge Baba Amravati University (SGBAU), Amravati</div></div><div class="date">2021</div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <div class="kicker">Let's connect</div>
+          <h2 class="section-title">Looking for a quality-focused automation engineer?</h2>
+          <p>I'm interested in opportunities across Senior QA Automation Engineer, Senior Test Automation Engineer and SDET roles.</p>
+          <div class="contact-links">
+            <a class="btn primary" href="mailto:c.ankit1106@gmail.com">Email Ankit</a>
+            <a class="btn secondary" href="tel:+918329543668">Call Ankit</a>
+            <a class="btn secondary" href="assets/Ankit_Chaudhari_Resume.pdf" download>View / Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner"><span>© <span id="year"></span> Ankit Chaudhari</span><span>Test Automation Engineer · Surat, India</span></div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
